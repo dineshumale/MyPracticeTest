@@ -10,5 +10,5 @@ test('Dynamic Controls',async({page})=>{
     await dynamic.verifyRemoveControl()
    
 
-    
+    }) 
   
